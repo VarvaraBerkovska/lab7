@@ -1,0 +1,5 @@
+def sum_two(a, b):
+    return a + b
+
+a, b = map(int, input("Введіть числа:").split())
+print(sum_two(a, b))
