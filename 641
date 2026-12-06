@@ -1,0 +1,12 @@
+def is_sublist(big, small):
+    n = len(big)
+    m = len(small)
+    for i in range(n - m + 1):
+        if big[i:i + m] == small:
+            return True
+    return False
+
+
+big = list(map(int, input().split()))
+small = list(map(int, input().split()))
+print(is_sublist(big, small))
