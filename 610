@@ -1,0 +1,6 @@
+def to_string(n):
+    return str(n)
+
+
+n = int(input("Введіть число:"))
+print(repr(to_string(n)))
